@@ -4,6 +4,9 @@
 
 Every byte of document layout analysis, content-stream surgery, and Matterhorn Protocol 89-condition auditing runs **100% locally on your Windows machine**—making it safe for FERPA university coursework, municipal financial schedules, HIPAA clinical forms, and restricted procurement records.
 
+- **Zero-Upload Browser PDF/UA-1 Inspector & Docs**: [https://pdfuakit.pages.dev](https://pdfuakit.pages.dev/?ref=github_readme)
+- **Editions & Offline ECDSA P-256 License Keys**: **Free Forever** 89-condition Matterhorn CLI/GUI auditor + 3 free full remediation exports (`<= 3` pages each); [Solo Pro (\$149 perpetual) & Institutional Pack (\$399/yr, 3 seats + 7x24 Hot Folders)](https://pdfuakit.pages.dev/#pricing?ref=github_readme)
+
 ---
 
 ## Key Capabilities
