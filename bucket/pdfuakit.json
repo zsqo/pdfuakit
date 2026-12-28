@@ -9,7 +9,7 @@
   "architecture": {
     "64bit": {
       "url": "https://github.com/zsqo/pdfuakit/releases/download/v0.1.0/PdfUaKit-Setup-win-x64.zip",
-      "hash": "aeac24851e31ad7f33b9fe5a930dad6a946755689f4bb78cf24811cbf77b18cd"
+      "hash": "2a6cc41104145e285d27f5be1e4277f68aa86a0ae241436531c445bf61c999fc"
     }
   },
   "bin": [
