@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "pdfuakit": {
+      "command": "C:\\Program Files\\PDFUAKit\\pdfuakit-mcp.exe",
+      "args": []
+    }
+  }
+}
